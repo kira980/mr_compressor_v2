@@ -1,0 +1,1 @@
+Static website. Deploy this directory to Cloudflare Pages. Set real business phone and WhatsApp in config.js before publishing; use international format. Verify catalogue specifications and domain before launch. No pricing tables. Product pages contain selected technical data from supplied catalogue. No backend required.
